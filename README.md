@@ -192,7 +192,7 @@ scan_stocks(tickers, max_workers=10)  # Increase for faster scanning
 
 ## License
 
-This project is open source and available for educational purposes.
+This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
 
 ## Contributing
 
