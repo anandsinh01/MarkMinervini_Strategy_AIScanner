@@ -14,6 +14,10 @@ A Streamlit web application that scans stocks based on Mark Minervini's Trend Te
 - 📥 **Export Results**: Download scan results as CSV for further analysis
 - 📈 **Real-Time Data**: Uses Yahoo Finance for up-to-date market data
 
+## Application Workflow
+
+![Application Workflow](docs/images/workflow.png)
+
 ## The 10 Minervini Criteria
 
 1. **Relative Performance > 70**: Stock outperforming the market (vs SPY)
