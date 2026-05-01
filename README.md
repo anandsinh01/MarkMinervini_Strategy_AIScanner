@@ -188,11 +188,10 @@ scan_stocks(tickers, max_workers=10)  # Increase for faster scanning
 
 - [Mark Minervini's Website](https://www.minervini.com/)
 - [Trade Like a Stock Market Wizard (Book)](https://www.amazon.com/Trade-Like-Stock-Market-Wizard/dp/0071807225)
-- [Yahoo Finance](https://finance.yahoo.com/)
 
 ## License
 
-This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ## Contributing
 
